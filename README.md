@@ -33,3 +33,7 @@ Il n'y a pas de comptes : toute personne qui ouvre la page voit et modifie la li
 ```nginx
 location = /todo_data.json { deny all; }
 ```
+
+## Licence
+
+[MIT](LICENSE)
